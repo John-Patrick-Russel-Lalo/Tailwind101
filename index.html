@@ -5,44 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="src/output.css" rel="stylesheet" />
   </head>
-  <main>
-  <body class="bg-conic-180 from-green-600 via-green-50 to-green-600 min-h-screen flex items-center justify-center">
-    <section class="flex flex-col gap-2 bg-green-900 radius-2xl p-10 m-5 rounded-lg md:max-w-2xl wd:self-center lg:p-10 shadow-2xl lg:max-w-5xl xl:w-auto">
-        <h1 class="text-1xl text-center text-white md:text-2xl lg:text-3xl xl:text-3xl">Hello There!</h1>
-        <h1 class="text-center text-emerald-200 text-3xl font-bold md:text-4xl lg:text-5xl xl:text-6xl">John Patrick Russel Lalo</h1>
-        <p class="text-center font-bold text-white font-mono md:text-1xl lg:text-2xl xl:text-2xl">Developer | Gamer | Pianist</p>
+  <body class="container">
+    <main>
+
+    <section class="container2">
+        <h1 class="container-title">Hello There!</h1>
+        <h1 class="name">John Patrick Russel Lalo</h1>
+        <p class="container-subtitle">Developer | Gamer | Pianist</p>
         <br>
-        <p class="text-white font-mono indent-10 text-justify tracking-wider md:text-2xl lg:text-3xl xl:text-3xl">
-            I’m a passionate <span class="underline decoration-emerald-200">developer</span> who loves creating interactive apps and games. I enjoy experimenting with new technologies and turning <span class="underline decoration-emerald-200">creative ideas</span> into real, working projects.
+        <p class="container-description">
+            I’m a passionate <span class="highlight">developer</span> who loves creating interactive apps and games. I enjoy experimenting with new technologies and turning <span class="highlight">creative ideas</span> into real, working projects.
         </p>
     </section>
 
-    <section class="flex flex-col gap-2 bg-green-900 radius-2xl p-10 m-5 rounded-lg md:max-w-2xl lg:p-10 shadow-2xl lg:max-w-5xl xl:w-auto">
-      <h1 class="mb-10 text-center text-1xl font-bold text-white">Places I want to go</h1>
-      <article class="grid sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-4 flex items-center">
-            <div class="bg-green-900 border border-white border-1 rounded-lg p-2 color-white m-2 justify-center align-center hover:scale-105 transition-transform duration-300 ease-in-out">
-              <img src="src/japan.avif" alt="japan" class="rounded-lg w-full h-64 object-cover">
-              <p class="text-center text-white">Japan</p>
+    <section class="places-section">
+      <h1 class="places-title">Places I want to go</h1>
+      <article class="places-grid">
+            <div class="place-card">
+              <img src="src/japan.avif" alt="japan" class="place-image">
+              <p class="place-name">Japan</p>
             </div>
-            <div class="bg-green-900 border border-white border-1 rounded-lg p-2 color-white m-2 justify-center align-center hover:scale-105 transition-transform duration-300 ease-in-out">
-              <img src="src/indonesia.jpg" alt="indo" class="rounded-lg self-center w-full h-64 object-cover">
-              <p class="text-center text-white font-mono">Indonesia</p>
+            <div class="place-card">
+              <img src="src/indonesia.jpg" alt="indo" class="place-image">
+              <p class="place-name">Indonesia</p>
             </div>
-            <div class="bg-green-900 border border-white border-1 rounded-lg p-2 color-white m-2 justify-center align-center hover:scale-105 transition-transform duration-300 ease-in-out">
-              <img src="src/italy.jpg" alt="italy" class="rounded-lg self-center w-full h-64 object-cover">
-              <p class="text-center text-white">Italy</p>
+            <div class="place-card">
+              <img src="src/italy.jpg" alt="italy" class="place-image">
+              <p class="place-name">Italy</p>
             </div>
-            <div class="bg-green-900 border border-white border-1 rounded-lg p-2 color-white m-2 justify-center align-center hover:scale-105 transition-transform duration-300 ease-in-out">
-              <img src="src/korea.jpg" alt="korea" class="rounded-lg self-center w-full h-64 object-cover">
-              <p class="text-center text-white">Korea</p>
+            <div class="place-card">
+              <img src="src/korea.jpg" alt="korea" class="place-image">
+              <p class="place-name">Korea</p>
             </div>
-            <div class="bg-green-900 border border-white border-1 rounded-lg p-2 color-white m-2 justify-center align-center hover:scale-105 transition-transform duration-300 ease-in-out lg:col-start-2">
-              <img src="src/china.avif" alt="china" class="rounded-lg self-center w-full h-64 object-cover">
-              <p class="text-center text-white">China</p>
+            <div class="place-card col-start-2">
+              <img src="src/china.avif" alt="china" class="place-image">
+              <p class="place-name">China</p>
             </div>
-            <div class="bg-green-900 border border-white border-1 rounded-lg p-2 color-white m-2 justify-center align-center hover:scale-105 transition-transform duration-300 ease-in-out lg:col-start-3">
-              <img src="src/peru.webp" alt="peru" class="rounded-lg self-center w-full h-64 object-cover">
-              <p class="text-center text-white">Peru</p>
+            <div class="place-card col-start-3">
+              <img src="src/peru.webp" alt="peru" class="place-image">
+              <p class="place-name">Peru</p>
             </div>
 
       </article>

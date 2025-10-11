@@ -1,2 +1,75 @@
 @import "tailwindcss";
 
+.container{
+    @apply bg-conic-180 from-green-600 via-green-50 to-green-600 min-h-screen flex items-center justify-center
+}
+
+.container2 {
+  @apply flex flex-col gap-2 bg-green-900 p-10 m-5 rounded-lg shadow-2xl 
+         md:max-w-2xl lg:p-10 lg:max-w-5xl xl:w-auto;
+}
+
+.container-title {
+  @apply text-sm text-center text-white 
+         md:text-2xl lg:text-lg xl:text-3xl;
+}
+
+.name {
+  @apply text-center text-emerald-200 text-3xl font-bold 
+         md:text-4xl lg:text-5xl xl:text-6xl;
+}
+
+.container-subtitle {
+  @apply text-center font-bold text-white font-mono 
+         md:text-xl lg:text-2xl xl:text-2xl;
+}
+
+.container-description {
+  @apply text-white font-mono indent-10 text-justify tracking-wider 
+         md:text-2xl lg:text-3xl xl:text-3xl;
+}
+
+.highlight {
+  @apply underline decoration-emerald-200;
+}
+
+
+
+.places-section {
+  @apply flex flex-col gap-2 bg-green-900 p-10 m-5 rounded-lg shadow-2xl 
+         md:max-w-2xl lg:p-10 lg:max-w-5xl xl:w-auto;
+}
+
+.places-title {
+  @apply mb-10 text-center text-xl font-bold text-white;
+}
+
+.places-grid {
+  @apply grid sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-4 items-center;
+}
+
+.place-card {
+  @apply bg-green-900 border border-white rounded-lg p-2 m-2 
+         hover:scale-105 transition-transform duration-300 ease-in-out;
+}
+
+.place-image {
+  @apply rounded-lg w-full h-64 object-cover;
+}
+
+.place-name {
+  @apply text-center text-white;
+}
+
+.place-name-mono {
+  @apply text-center text-white font-mono;
+}
+
+.col-start-2 {
+  @apply lg:col-start-2;
+}
+
+.col-start-3 {
+  @apply lg:col-start-3;
+}
+
